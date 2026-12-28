@@ -1,0 +1,24 @@
+{
+  "name": "sharpflare-slow-d1",
+  "main": "build/worker/shim.mjs",
+  "compatibility_date": "2026-05-10",
+  "build": {
+    // dirty-fix: add NetWasm event-driven async export switch and enable it in shim.mjs
+    "command": "dotnet build SharpFlareSlowD1.csproj -c Release && node patch-netwasm-observer.mjs",
+    "watch_dir": ["Worker.cs", "SharpFlareSlowD1.csproj"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sharpflare-slow-d1",
+      "database_id": "432bd65f-28e7-4cc9-b5bc-dbb35202efb6"
+    }
+  ],
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true
+    }
+  }
+}

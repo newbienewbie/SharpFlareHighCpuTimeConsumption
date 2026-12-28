@@ -1,0 +1,19 @@
+{
+  "name": "sharpflare-slow-d1-ts",
+  "main": "index.ts",
+  "compatibility_date": "2026-05-10",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sharpflare-slow-d1",
+      "database_id": "432bd65f-28e7-4cc9-b5bc-dbb35202efb6"
+    }
+  ],
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true
+    }
+  }
+}
